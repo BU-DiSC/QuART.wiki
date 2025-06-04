@@ -4,8 +4,8 @@ Welcome to the Qu-ART wiki!
 
 ## root_id
 
-This is the id of the root node. It is valid at all times. It is initially a `LEAF` node. It is updated only
-by `insert` where it becomes an `INTERNAL` node.
+This is the id of the root node. It is valid at all times. It is initially a `LEAF` node. It is updated
+by `insert` and `erase`.
 
 # FAST PATH
 
