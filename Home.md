@@ -11,10 +11,10 @@ by `insert` where it becomes an `INTERNAL` node.
 
 ## fp_id
 
-This is the id of the fast node (tail/lil/lol). It is valid at all times. It is always a `LEAF` node. It is updated
+This is the id of the fast node (tail/lil). It is valid at all times. It is always a `LEAF` node. It is updated
 according to the update policy of the strategy.
 
-- tail: it is always equal to the `tail_id`.
+- tail: it is the right most node in the tree
 - lil: it is updated to the node id that got the latest insert.
 
 ## fp_min
