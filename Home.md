@@ -19,8 +19,7 @@ according to the update policy of the strategy.
 
 ## fp_min
 
-This is the minimum value that the fast node accepts (inclusive). It is valid only when `fp_id` is not equal
-to `head_id`.
+This is the minimum value that the fast node accepts (inclusive).
 
 ## fp_max
 
