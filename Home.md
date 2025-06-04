@@ -23,8 +23,7 @@ This is the minimum value that the fast node accepts (inclusive).
 
 ## fp_max
 
-This is the maximum value that the fast node accepts (exclusive). It is valid only when `fp_id` is not equal
-to `tail_id`.
+This is the maximum value that the fast node accepts (exclusive). It is valid only when `fp_id` is not equal to tail.
 
 ## fp_path
 
