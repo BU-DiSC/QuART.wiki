@@ -2,7 +2,7 @@ Welcome to the Qu-ART wiki!
 
 # NODE IDS
 
-## root_id
+## root
 
 This is the reference of the root node. It is valid at all times. It is initially a `LEAF` node. It is updated
 by `insert` and `erase`.
