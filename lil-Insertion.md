@@ -1,4 +1,3 @@
-# QuART_lil Insertion Algorithm
 ## Metadata
 Class QuART_lil represents a QuART tree with lil implementation. It uses the following metadata to perform lil insertions:  
 
