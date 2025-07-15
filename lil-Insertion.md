@@ -51,7 +51,7 @@ Public-facing insert function that calls the recursive __insert__ function.
         - Set __fp_leaf__ to be null.
     - Then, perform an insertion starting at the __root__.
 
-### insert (private, recursive)
+### insertRecursive (private)
 
 Private function that recursively traverses the tree and performs logic for inserting new values. 
 
@@ -105,7 +105,7 @@ Private function that recursively traverses the tree and performs logic for inse
         - Increment __fp_depth__ by the length of the __node__ prefix.
 - Check for a child internal node in __node__.
 - If __node__ has a child internal node (designated as "child"):
-    - Call __insert(this, child, reference to child, key, depth + 1, value, maxKeyLength, false)__.
+    - Call __insertRecursive(this, child, reference to child, key, depth + 1, value, maxKeyLength, false)__.
     - Return.
 - *If __node__ is an internal node and its prefix matches the corresponding portion of __key__ then the leaf for __value__ must belong on the same path as __node__. If this is true and __node__ has no internal node children that __key__ might possibly be inserted into then the leaf for __value__ can only be inserted into __node__.*
 - Create a new leaf for __value__ and set __fp_leaf__ to be this leaf.
