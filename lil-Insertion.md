@@ -38,10 +38,10 @@ Public-facing insert function that calls the recursive __insert__ function.
 
 
 #### Algorithm  
-- If __canLilInsert(key)__ returns true and __fp__ does not have enough children to fill its capacity, __value__ can be inserted on the fast path.
+- If __fp__ is not null, __canLilInsert(key)__ returns true, and __fp__ does not have enough children to fill its capacity, __value__ can be inserted on the fast path.
 - If inserting to the fast path, call __insert(this, *fp_ref, fp_ref, key, fp_depth, value, maxPrefixLength, true)__.
-    - Insert starting from __fp__ instead of from __root__.
-- Else, set fast path metadata to include only the root and call __insert(this, root, &root, key, 0, value, maxPrefixLength, true)__.
+    - *Insert starting from __fp__ instead of from __root__.*
+- Else, set fast path metadata to include only the root and call __insert(this, root, &root, key, __root__ prefix length, value, maxPrefixLength, true)__.
     - The new fast path will be built as this insert is processed so the relevant metadata needs to be set to just the root to prepare for this.
         - Set all values in __fp_path__ and __fp_path_ref__ but the first to be null.
         - Set __fp_path_length__ to 1.
@@ -49,7 +49,7 @@ Public-facing insert function that calls the recursive __insert__ function.
         - Set __fp__ to be __root__.
         - Set __fp_ref__ to be a reference to __root__.
         - Set __fp_leaf__ to be null.
-    - Then, perform a normal tree insertion starting at the __root__.
+    - Then, perform an insertion starting at the __root__.
 
 ### insert (private, recursive)
 
@@ -71,8 +71,8 @@ Private function that recursively traverses the tree and performs logic for inse
 - If __node__ is a leaf:
     - Create a new node4 with a prefix of the common sections of both __key__ and the key of __node__.
     - Create a new leaf for __value__, then insert it and __node__ into the new node4 as children.
-    - Update __root__ and the value referenced by __nodeRef__ to be the new node4.
-        - *Since the current root is a leaf, it must be that this node4 will be the only internal node in the tree and thus must be the new root.*
+    - Update the value referenced by __nodeRef__ to be the new node4.
+        - *Since the current root is a leaf, it must be that this node4 will be the only internal node in the tree and thus must be the new root. __nodeRef__ must be referencing the root in this case so __root__ does not need to be directly modified.*
     - Update fast path metadata.
         - Update __fp__ to be __root__ and __fp_ref__ to be __nodeRef__.
         - Update the value of __fp_path[0]__ to be __root__ and __fp_path_ref[0]__ to be __nodeRef__.
@@ -82,7 +82,7 @@ Private function that recursively traverses the tree and performs logic for inse
     - Return.
 - If __node__ has a prefix:
     - If the prefix of __node__ does not match the section of __key__ corresponding to the current __depth__:
-        - *This condition would mean that __key__ does not fit into the current __node__ and cannot be inserted into it or one of its children. A new branch needs to be added to accomodate the new __key__.*
+        - *This condition would mean that __key__ does not fit into the current __node__ and cannot be inserted into it or one of its children. A new branch needs to be added to accommodate the new __key__.*
         - Create a new node4 with a prefix of the common sections of both __key__ and the key of __node__. Set the value of __nodeRef__ to be the new node4.
         - Replace the prefix of __node__ with its current prefix minus the section that is now the prefix of the new node4.
         - Create a new leaf for __value__, then insert it and __node__ into the new node4 as children.
