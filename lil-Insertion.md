@@ -14,8 +14,9 @@ Class QuART_lil represents a QuART tree with lil implementation. It uses the fol
 ## Functions
 
 ### canLilInsert
-#### Description
+
 Determines if a key fits on the end of the current fast path.
+
 #### Arguments  
 - __uint8_t key[]__: *The key of some value to insert*  
 
@@ -28,8 +29,9 @@ Determines if a key fits on the end of the current fast path.
     - Else, they must share a path and the fast path insert is viable. Return True.  
 
 ### insert (public)
-#### Description
+
 Public-facing insert function that calls the recursive __insert__ function.
+
 #### Arguments  
 - __uint8_t__ key[]: *The key of the value to be inserted*
 - __uintptr_t__ value: *The value to be inserted*
@@ -50,8 +52,9 @@ Public-facing insert function that calls the recursive __insert__ function.
     - Then, perform a normal tree insertion starting at the __root__.
 
 ### insert (private, recursive)
-#### Description
+
 Private function that recursively traverses the tree and performs logic for inserting new values. 
+
 #### Arguments
 - __ArtNode* node__: *The internal node of the tree being inserted into in this call*
 - __ArtNode** nodeRef__: *The pointer to __node__ within the tree*
