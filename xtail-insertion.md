@@ -2,11 +2,11 @@
 
 // key is an array of bytes
 
-root <- tree.root\
-leafValue <- tree.fp_leaf\
+root &#8592 tree.root\
+leafValue &#8592 tree.fp_leaf\
 **IF** (root != NULL AND root is not a leaf node):\
 &nbsp; &nbsp; **FOR** i = 0 to 2:\
-&nbsp; &nbsp; &nbsp; &nbsp; leafByte <- i'th byte of leafValue\
+&nbsp; &nbsp; &nbsp; &nbsp; leafByte &#8592 i'th byte of leafValue\
 &nbsp; &nbsp; &nbsp; &nbsp; **IF** (byte == key[i]):\
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; continue\
 &nbsp; &nbsp; &nbsp; &nbsp; **ELSE IF** (byte == key[i]):\
