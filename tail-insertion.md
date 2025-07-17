@@ -18,7 +18,7 @@ ELSE:\
 &nbsp; &nbsp; insert from root, store recursed nodes in temp array, if key > fp_leaf then change fp
 
 Bottlenecks:
-* Minimal amount of fp inserts because key is rarely greater than fp_leaf
+* Minimal amount of fp inserts occur because key is rarely greater than fp_leaf
 * During normal insertion, if the key is less than fp_leaf, storing temp fp path information is unnecessary
 
 
