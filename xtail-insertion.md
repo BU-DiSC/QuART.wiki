@@ -10,7 +10,7 @@ IF (root != NULL AND root is not a leaf node):\
 &nbsp; &nbsp; &nbsp; &nbsp; IF (byte == key[i]):\
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; continue\
 &nbsp; &nbsp; &nbsp; &nbsp; ELSE IF (byte == key[i]):\
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; insert from root, only update fp_path, fp_ref, and fp_depth information if they change 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; insert from root, only update fp_path, fp_ref, and fp_depth information if they change\
 &nbsp; &nbsp; &nbsp; &nbsp; ELSE:\
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; reset fp_path, insert from root, append to fp_path when recursing, change fp_leaf, fp_ref and fp_depth at the end\
 ELSE:\
@@ -24,7 +24,7 @@ Bottlenecks:
 Possible Optimizations:
 * A IQR method to change fp (similar to QuIT) would help more fast path insertions to happen.
 * Deciding whether to fp insert or to normal insert takes some time, which can be optimized.
-* When 
+* When the byte differs, we insert from root. Optimally we would like to insert from the point of difference.
 
 
 
