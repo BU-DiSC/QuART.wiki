@@ -17,7 +17,7 @@ leafValue <- tree.fp_leaf\
 &nbsp; &nbsp; do the first and second inserts of the workload
 
 insert from fast path, only update fp_path, fp_ref, and fp_depth information if they change.
-We don't need to update fp_leaf information since only the bytes from 0 to 2 in the leaf matter.
+_We don't need to update fp_leaf information since only the bytes from 0 to 2 in the leaf matter._
 
 Bottlenecks:
 * Minimal amount of fp inserts occur because key is rarely greater than fp_leaf.
