@@ -22,8 +22,8 @@ Bottlenecks:
 * Minimal amount of fp inserts occur because key is rarely greater than fp_leaf.
 
 Possible Optimizations:
-* A IQR method to change fp (similar to QuIT) would help more fast path insertions to happen.
 * Deciding whether to fp insert or to normal insert takes some time, which can be optimized.
+* A IQR method to change fp (similar to QuIT) would help more fast path insertions to happen.
 * When the byte differs, we insert from root. Optimally we would like to insert from the point of difference.
 
 
