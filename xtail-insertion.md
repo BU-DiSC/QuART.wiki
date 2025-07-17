@@ -16,7 +16,7 @@ leafValue <- tree.fp_leaf\
 **ELSE**:\
 &nbsp; &nbsp; do the first and second inserts of the workload
 
-insert from fast path, only update fp_path, fp_ref, and fp_depth information if they change[^1]
+insert from fast path, only update fp_path, fp_ref, and fp_depth information if they change[^1].
 
 [^1]: asdfasfasd\
 
