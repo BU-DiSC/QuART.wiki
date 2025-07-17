@@ -10,7 +10,7 @@ IF (root != NULL AND root is not a leaf node):\
 &nbsp; &nbsp; &nbsp; &nbsp; IF (byte != key[i]):\
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; insert from root, store recursed nodes in temp array, if key > fp_leaf then change fp\
 ELSE:\
-&nbsp; &nbsp; do the first and second inserts of the workload\
+&nbsp; &nbsp; do the first and second inserts of the workload
 
 IF last byte of key is greater than last byte of fp_leaf:\
 &nbsp; &nbsp; do fast path insert\
