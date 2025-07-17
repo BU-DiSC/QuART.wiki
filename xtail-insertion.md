@@ -16,11 +16,10 @@ IF (root != NULL AND root is not a leaf node):\
 ELSE:\
 &nbsp; &nbsp; do the first and second inserts of the workload
 
-do fast path, only update fp_path, fp_ref, and fp_depth information if they change 
+insert from fast path, only update fp_path, fp_ref, and fp_depth information if they change 
 
 Bottlenecks:
-* Minimal amount of fp inserts because key is rarely greater than fp_leaf
-* During normal insertion, if the key is less than fp_leaf, storing temp fp path information is unnecessary
+* Minimal amount of fp inserts occur because key is rarely greater than fp_leaf
 
 
 
