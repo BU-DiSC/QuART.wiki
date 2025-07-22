@@ -31,4 +31,4 @@ _N,K,L,type_of_tree,avg_insert_time,avg_query_time_
 50000000,90,30,QuART_lil,12812568084,9343985739
 50000000,90,30,QuART_xtail,11578065770,9131572091
 ```
-<img width="4770" height="2369" alt="image" src="https://github.com/user-attachments/assets/5881364b-ad16-4e88-ac9e-c2835d13d2ab" />
+<img width="300" height="2369" alt="image" src="https://github.com/user-attachments/assets/5881364b-ad16-4e88-ac9e-c2835d13d2ab" />
