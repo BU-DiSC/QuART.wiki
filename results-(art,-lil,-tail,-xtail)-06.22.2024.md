@@ -1,5 +1,3 @@
-CSV:
-
 ```
 N,K,L,type_of_tree,avg_insert_time,avg_query_time
 50000000,0,0,ART,5566010884,3807440573
