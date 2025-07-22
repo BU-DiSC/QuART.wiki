@@ -1,5 +1,5 @@
 ```
-N,K,L,type_of_tree,avg_insert_time,avg_query_time
+N,K,L,type_of_tree,insert_time,query_time
 50000000,0,0,ART,5566010884,3807440573
 50000000,0,0,QuART_lil,3039052099,3842770205
 50000000,0,0,QuART_tail,4493561765,3833953519
