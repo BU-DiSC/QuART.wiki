@@ -94,4 +94,4 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 50000000,90,30,QuART_iglilRevised,12985016518,9911956050
 ```
 
-<img width="11970" height="2368" alt="tree_performance_comparison" src="https://github.com/user-attachments/assets/ae6d536c-af2c-4293-9954-db45c50ea2de" />
+<img width="11970" height="500" alt="tree_performance_comparison" src="https://github.com/user-attachments/assets/ae6d536c-af2c-4293-9954-db45c50ea2de" />
