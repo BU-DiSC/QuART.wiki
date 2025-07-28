@@ -137,4 +137,4 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 50000000,90,30,QuART_stail,13535332344,10692967667
 ```
 
-<img width="11970" height="2368" alt="tree_performance_comparison" src="https://github.com/user-attachments/assets/87b8b753-c252-4603-bc59-7ddae9cac79b" />
+<img width="4770" height="400" alt="insertion_times_comparison" src="https://github.com/user-attachments/assets/67c5230c-6b3c-4e0c-a0dc-cba8663901c4" />
