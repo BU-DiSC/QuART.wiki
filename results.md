@@ -214,4 +214,4 @@ N,K,L,tree_type,fast_path_inserts,root_inserts
 50000000,90,30,QuART_stail,3973926,46026074
 ```
 
-<img width="4770" height="500" alt="image" src="https://github.com/user-attachments/assets/c93555b1-0486-4f3c-814d-411f41b4bbb3" />
+<img width="4770" height="450" alt="image" src="https://github.com/user-attachments/assets/c93555b1-0486-4f3c-814d-411f41b4bbb3" />
