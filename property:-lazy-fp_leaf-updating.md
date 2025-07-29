@@ -1,0 +1,23 @@
+Let's say that we are inserting [133121, 197384, 197127] (hex: [0x00020901, 0x00030308, 0x00030207]) into a base QuART_lil tree. After insertion, the tree looks like this:
+
+```
+Node4 [0x61af40] prefix=[0]
+    Leaf(133121)
+    Node4 [0x61af80] prefix=[]
+        Leaf(197127)
+        Leaf(197384)
+```
+
+fp points to Node4 [0x61af80], and fp_leaf points to Leaf(197127). Now, assume that we are inserting 197405 and turn lazy fp_leaf updating ON. Since hex representation of 197405 is 0x00030329, the tree looks like this after insertion:
+
+```
+Node4 [0x61af40] prefix=[0]
+    Leaf(133121)
+    Node4 [0x61af80] prefix=[]
+        Leaf(197127)
+        Leaf(197384)
+        Leaf(197405)
+```
+
+fp still points to Node4 [0x61af80], but since lazy fp_leaf updating is ON, we don't update fp_leaf. fp_leaf still points to Leaf(197127). 
+
