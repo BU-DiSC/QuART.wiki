@@ -22,3 +22,5 @@ Node4 [0x61af40] prefix=[0]
 fp still points to Node4 [0x61af80], but since lazy fp_leaf updating is ON, we don't update fp_leaf. fp_leaf still points to Leaf(197127). 
 
 This helps reduce insertion times because updating the leaf is unnecessary. When determining whether we should do fast path insert, we iterate over the first three bytes of the fp_leaf - in this case 3, 2, 7. We never need the last byte. 
+
+Summary: During fp insert, fp still changes if it needs to change, but fp_leaf doesn't change. 
