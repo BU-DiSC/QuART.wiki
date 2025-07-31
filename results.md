@@ -216,7 +216,7 @@ N,K,L,tree_type,fast_path_inserts,root_inserts
 
 <img width="4770" height="450" alt="image" src="https://github.com/user-attachments/assets/c93555b1-0486-4f3c-814d-411f41b4bbb3" />
 
-#$ 06.31.2025
+## 06.31.2025
 
 ```
 N,K,L,type_of_tree,avg_insert_time,avg_query_time
