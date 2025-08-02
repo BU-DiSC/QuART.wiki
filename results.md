@@ -562,6 +562,6 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 50000000,90,90,QuART_stail,19599239232,17701936302
 ```
 
-<img width="3255" height="2974" alt="image" src="https://github.com/user-attachments/assets/40f4964a-c3a9-4919-ab9f-2e92d8ff2269" />
+<img width="3255" height="800" alt="image" src="https://github.com/user-attachments/assets/40f4964a-c3a9-4919-ab9f-2e92d8ff2269" />
 
 
