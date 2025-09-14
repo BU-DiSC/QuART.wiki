@@ -654,4 +654,4 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 500000000,5,5,QuART_stail,13197684443,1099334825
 ```
 
-<img width="2000" height="2000" alt="heatmap" src="https://github.com/user-attachments/assets/6b0af94f-ffc5-4b7a-ae76-f44f245ab50e" />
+<img width="3200" height="800" alt="heatmap" src="https://github.com/user-attachments/assets/6b0af94f-ffc5-4b7a-ae76-f44f245ab50e" />
