@@ -881,4 +881,4 @@ N,K,L,number_of_fp_inserts,number_of_top_inserts,number_of_fp_changes
 500000000,5,10,473038341,26961659,1953126
 ```
 
-<img width="3569" height="2371" alt="image" src="https://github.com/user-attachments/assets/aa961096-8b31-4b19-aff4-79ca93f08d58" />
+<img width="3569" height="600" alt="image" src="https://github.com/user-attachments/assets/aa961096-8b31-4b19-aff4-79ca93f08d58" />
