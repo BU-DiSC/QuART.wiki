@@ -108,5 +108,5 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 ```
 <img width="3470" height="800" alt="QuART_lil_vs_ART_heatmap" src="https://github.com/user-attachments/assets/38916449-8d4d-467a-9c2c-78de10199546" />
 <img width="3470" height="800" alt="QuART_stail_reset_bidir_vs_ART_heatmap" src="https://github.com/user-attachments/assets/cce7e9b7-0bf2-4d7d-98ec-29cf3f4a6cd3" />
-<img width="3345" height="800" alt="QuART_stail_reset_bidir_vs_QuART_lil_can_heatmap" src="https://github.com/user-attachments/assets/80e37af2-9650-4540-a8dc-99489121f833" />
 <img width="3470" height="800" alt="QuART_tail_vs_ART_heatmap" src="https://github.com/user-attachments/assets/2408f210-2dce-4220-8900-b4929487ba4b" />
+<img width="3345" height="800" alt="QuART_stail_reset_bidir_vs_QuART_lil_can_heatmap" src="https://github.com/user-attachments/assets/80e37af2-9650-4540-a8dc-99489121f833" />
