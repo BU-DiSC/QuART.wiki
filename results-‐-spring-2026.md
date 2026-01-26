@@ -130,6 +130,6 @@ N,insertion_method,insertion_time_ns,query_time_ns
 2000000000,regular,54591469831,37992901218
 2000000000,bulkload,5070808002,38929404159
 ```
-<img width="2968" height="600" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
+<img width="2968" height="500" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
 
 
