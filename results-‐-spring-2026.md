@@ -110,3 +110,26 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 <img width="3470" height="800" alt="QuART_stail_reset_bidir_vs_ART_heatmap" src="https://github.com/user-attachments/assets/cce7e9b7-0bf2-4d7d-98ec-29cf3f4a6cd3" />
 <img width="3470" height="800" alt="QuART_tail_vs_ART_heatmap" src="https://github.com/user-attachments/assets/2408f210-2dce-4220-8900-b4929487ba4b" />
 <img width="3345" height="800" alt="QuART_stail_reset_bidir_vs_QuART_lil_can_heatmap" src="https://github.com/user-attachments/assets/80e37af2-9650-4540-a8dc-99489121f833" />
+
+## 01.26.2026
+
+```
+N,insertion_method,insertion_time_ns,query_time_ns
+100000000,regular,2760065520,2359336266
+100000000,bulkload,260355849,2446605451
+250000000,regular,7231329679,5894656824
+250000000,bulkload,657445314,6111589460
+500000000,regular,14193578962,9970737531
+500000000,bulkload,1298006572,10595109890
+750000000,regular,21134257928,14968983595
+750000000,bulkload,1903233179,15878710583
+1000000000,regular,27864552914,18992463626
+1000000000,bulkload,2523120946,19473178565
+1500000000,regular,41214078121,28481380604
+1500000000,bulkload,3796778261,29196654328
+2000000000,regular,54591469831,37992901218
+2000000000,bulkload,5070808002,38929404159
+```
+<img width="2968" height="1766" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
+
+
