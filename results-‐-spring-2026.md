@@ -1,4 +1,4 @@
-## 01.24.2026
+# 01.24.2026
 ```
 N,K,L,type_of_tree,avg_insert_time,avg_query_time
 500000000,0,0,ART,14382460955,1094021024
@@ -111,7 +111,7 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 <img width="3470" height="800" alt="QuART_tail_vs_ART_heatmap" src="https://github.com/user-attachments/assets/2408f210-2dce-4220-8900-b4929487ba4b" />
 <img width="3345" height="800" alt="QuART_stail_reset_bidir_vs_QuART_lil_can_heatmap" src="https://github.com/user-attachments/assets/80e37af2-9650-4540-a8dc-99489121f833" />
 
-## 01.26.2026
+# 01.26.2026
 
 ```
 N,insertion_method,insertion_time_ns,query_time_ns
@@ -130,6 +130,6 @@ N,insertion_method,insertion_time_ns,query_time_ns
 2000000000,regular,54591469831,37992901218
 2000000000,bulkload,5070808002,38929404159
 ```
-<img width="2968" height="1766" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
+<img width="2968" height="600" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
 
 
