@@ -140,4 +140,9 @@ N,insertion_method,insertion_time_ns,query_time_ns
 ```
 <img width="2968" height="500" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
 
-
+# 01.29.2026
+```
+config,run,num_rows,maintenance_work_mem,index_vacuum_count,dead_tuple_bytes,elapsed_seconds,cpu_user,cpu_system
+ART,1,100000000,64MB,1,0,370.742,41.54,17.09
+QuART,1,100000000,64MB,1,0,363.212,39.76,16.83
+```
