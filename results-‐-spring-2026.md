@@ -142,7 +142,7 @@ N,insertion_method,insertion_time_ns,query_time_ns
 
 # 01.29.2026
 ```
-config,run,num_rows,maintenance_work_mem,index_vacuum_count,dead_tuple_bytes,elapsed_seconds,cpu_user,cpu_system
-ART,1,100000000,64MB,1,0,370.742,41.54,17.09
-QuART,1,100000000,64MB,1,0,363.212,39.76,16.83
+config,run,num_rows,maintenance_work_mem,index_vacuum_count,dead_tuple_bytes,elapsed_seconds,tidstore_insert_seconds,cpu_user,cpu_system
+ART,1,100000000,64MB,1,0,73.637,2.829,40.52,13.50
+QuART,1,100000000,64MB,1,0,69.467,2.348,38.29,11.43
 ```
