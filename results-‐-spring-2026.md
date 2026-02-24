@@ -148,6 +148,7 @@ QuART,1,100000000,64MB,1,0,69.467,2.348,38.29,11.43
 ```
 
 # 02.24.2026
+## QuART Redis Standalone Results
 ```
 N,K,L,tree_type,run,insert_ns,query_ns
 500000000,0,0,RAX,1,150730583816,74627037473
