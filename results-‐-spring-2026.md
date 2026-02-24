@@ -140,15 +140,16 @@ N,insertion_method,insertion_time_ns,query_time_ns
 ```
 <img width="2968" height="500" alt="bulkload_time_comparison" src="https://github.com/user-attachments/assets/8ce7ae7c-3c1a-47d0-9ddb-41fd93b3d152" />
 
-# 01.29.2026
+# 02.15.2026 
+## QuART Postgres - System Results
 ```
-config,run,num_rows,maintenance_work_mem,index_vacuum_count,dead_tuple_bytes,elapsed_seconds,tidstore_insert_seconds,cpu_user,cpu_system
-ART,1,100000000,64MB,1,0,73.637,2.829,40.52,13.50
-QuART,1,100000000,64MB,1,0,69.467,2.348,38.29,11.43
+config,run,num_rows_updated,number_of_keys_inserted_in_index,maintenance_work_mem,index_vacuum_count,elapsed_seconds
+ART,1,1000000000,433333333,64MB,1,893.30
+QuART,1,1000000000,433333333,64MB,1,759.78
 ```
 
 # 02.24.2026
-## QuART Redis Standalone Results
+## QuART Redis - Standalone Results
 ```
 N,K,L,tree_type,run,insert_ns,query_ns
 500000000,0,0,RAX,1,150730583816,74627037473
