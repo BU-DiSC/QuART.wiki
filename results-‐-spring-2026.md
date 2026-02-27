@@ -190,8 +190,8 @@ N,K,L,tree_type,run,insert_ns,query_ns
 500000000,100,100,QuART,3,367946431033,214338139264
 ```
 
-#02.27.2026
-## QuART Redis - Updated Standalone Results
+# 02.27.2026
+## QuART Redis - Standalone Results
 
 ```
 N,K,L,tree_type,run,insert_ns,query_ns
