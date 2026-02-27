@@ -191,7 +191,7 @@ N,K,L,tree_type,run,insert_ns,query_ns
 ```
 
 # 02.27.2026
-## QuART Redis - Standalone Results
+## QuART Redis - Updated Standalone Results
 
 ```
 N,K,L,tree_type,run,insert_ns,query_ns
