@@ -232,3 +232,4 @@ N,K,L,tree_type,run,insert_ns,query_ns
 500000000,100,100,RAX,3,294384620884,233469395242
 500000000,100,100,QuART,3,314494787399,232558431827
 ```
+<img width="3572" height="1483" alt="quart_redis_standalone" src="https://github.com/user-attachments/assets/8d838da7-49a4-40e9-b4ca-c21cd6734bbc" />
