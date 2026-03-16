@@ -273,3 +273,12 @@ k_sortedness,tree_type,ingestion_throughput
 0,ART,29.0
 0,QuART,43.5
 ```
+
+# 03.15.2026
+## TPC-C Experiment (QuART_stail_bidir_reset vs ART)
+
+```
+number_of_keys,tree_type,insert_ns,query_ns
+10000000,ART,3560045639,3014059832
+10000000,QuART_stail_reset_bidir,2369006873,3021535949
+```
