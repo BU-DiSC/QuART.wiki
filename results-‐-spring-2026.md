@@ -315,4 +315,4 @@ N,tree_type,insertion_time_ns,query_time_ns
 100000000,QuART_stail_reset,2473347184,243430529
 100000000,QuART_stail_reset_bidir,2563889735,3020023686
 ```
-<img width="1200" height="500" alt="tpcc_insertion_throughput" src="https://github.com/user-attachments/assets/5a996a21-78d0-4499-b963-7caad784495c" />
+<img width="1200" height="600" alt="tpcc_insertion_throughput" src="https://github.com/user-attachments/assets/5a996a21-78d0-4499-b963-7caad784495c" />
