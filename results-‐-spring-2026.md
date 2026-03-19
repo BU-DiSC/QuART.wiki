@@ -120,6 +120,7 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 <img width="3345" height="800" alt="QuART_stail_reset_bidir_vs_QuART_lil_can_heatmap" src="https://github.com/user-attachments/assets/80e37af2-9650-4540-a8dc-99489121f833" />
 
 # 01.26.2026
+## Bulk Loading Experiment Results
 
 ```
 N,insertion_method,insertion_time_ns,query_time_ns
