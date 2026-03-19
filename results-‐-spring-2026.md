@@ -402,4 +402,4 @@ workload_N500000000_K5_L5,QuART_stail_reset_bidir,19469679127,20231898971
 workload_N500000000_K5_L5,QuIT,38766332764,58318643597
 ```
 
-<img width="2400" height="400" alt="quit_insert_throughput" src="https://github.com/user-attachments/assets/bee65ad1-6d95-4993-8031-e3e70dec0851" />
+<img width="2400" height="300" alt="quit_insert_throughput" src="https://github.com/user-attachments/assets/bee65ad1-6d95-4993-8031-e3e70dec0851" />
