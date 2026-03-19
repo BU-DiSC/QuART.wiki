@@ -116,7 +116,7 @@ N,K,L,type_of_tree,avg_insert_time,avg_query_time
 ## stail (w/reset and bidirection) % improvement
 <img width="3470" height="800" alt="QuART_stail_reset_bidir_vs_ART_heatmap" src="https://github.com/user-attachments/assets/cce7e9b7-0bf2-4d7d-98ec-29cf3f4a6cd3" />
 
-# stail vs lil (over lil)
+## stail vs lil (over lil)
 <img width="3345" height="800" alt="QuART_stail_reset_bidir_vs_QuART_lil_can_heatmap" src="https://github.com/user-attachments/assets/80e37af2-9650-4540-a8dc-99489121f833" />
 
 # 01.26.2026
