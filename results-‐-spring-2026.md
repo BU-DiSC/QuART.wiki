@@ -408,4 +408,4 @@ workload_N500000000_K5_L5,QuIT,38766332764,58318643597
 
 ## Intro Graph - Draft #2
 
-<img width="1200" height="600" alt="intro_figure" src="https://github.com/user-attachments/assets/5d580426-2e33-42f7-951b-b9b4b02111ae" />
+<img width="1200" height="500" alt="intro_figure" src="https://github.com/user-attachments/assets/5d580426-2e33-42f7-951b-b9b4b02111ae" />
