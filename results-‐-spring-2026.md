@@ -405,3 +405,7 @@ workload_N500000000_K5_L5,QuIT,38766332764,58318643597
 <img width="2400" height="300" alt="quit_insert_throughput" src="https://github.com/user-attachments/assets/ca417b64-58c9-4fa5-8744-ec2755fedb6c" />
 
 <img width="2400" height="300" alt="quit_lookup_throughput" src="https://github.com/user-attachments/assets/80735dd7-b00d-4d0c-872b-74d58e4e39d2" />
+
+## Intro Graph - Draft #2
+
+<img width="1200" height="750" alt="intro_figure" src="https://github.com/user-attachments/assets/5d580426-2e33-42f7-951b-b9b4b02111ae" />
