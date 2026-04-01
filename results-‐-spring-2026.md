@@ -868,9 +868,9 @@ N,K,L,tree_type,run,insert_ns,query_ns
 500000000,5,5,QuART,3,344019252049,110703501539
 ```
 
-## 04.01.2026
+# 04.01.2026
 
-# Redis Standalone Results
+## Redis Standalone Results
 
 ```
 N,K,L,tree_type,insert_ns,query_ns
